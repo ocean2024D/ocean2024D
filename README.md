@@ -69,6 +69,20 @@ I like finding out *why* an alert fired. I build home labs, break things on purp
 ![Hack The Box](https://img.shields.io/badge/Hack_The_Box-9FEF00?style=flat-square&logo=hackthebox&logoColor=black)
 [![Codewars](https://img.shields.io/badge/Codewars-B1361E?style=flat-square&logo=codewars&logoColor=white)](https://www.codewars.com/users/ocean2024D)
 
+🎓 Certifications
+ManageEngine Certified Product Associate (MECPA) – Log360 SIEM · June 2026 (valid until June 2027)
+Road2Cyber WHOAMI Challenge – Final · ECSO × Cyber Ranges, ECSO Skills Summit, Brussels (Nov 2026) · 6 CPE credits
+ECSO Practitioner Credential – Specialist level: Digital Forensics & Threat / Network Forensics. Lead in Digital Forensics, Diamond scenario badge.
+Cisco Certified Network Associate (CCNA)
+Cisco Networking Academy course: CCNA: Introduction to Networks · Verify on Credly
+AWS re/Start Graduate
+AWS Certified Cloud Practitioner
+📚 Currently learning
+TryHackMe SOC Level 1 path
+Building a home SOC lab: Wazuh, Suricata and Microsoft Sentinel
+SOAR automation with Shuffle and TheHive
+Offensive practice on Hack The Box: understanding the attacker to detect them better
+
 ---
 
 ## 📚 Currently learning
